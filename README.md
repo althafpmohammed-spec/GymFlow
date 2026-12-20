@@ -4,7 +4,7 @@ A modern, open-source gym management system built with React.
 
 GymFlow is a responsive gym management dashboard designed to help gym owners organize members, track attendance, manage membership plans and record payments from one place.
 
-«Project status: Early MVP / Demo. Currently uses sample data. Database persistence, authentication and production security are planned.»
+> **Project status:** Early MVP / Demo. Currently uses sample data. Database persistence, authentication and production security are planned.
 
 ✨ Features
 
